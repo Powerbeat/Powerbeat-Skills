@@ -58,7 +58,8 @@ Powerbeat returns the Power, Energy, device, forecast, rule, command, and House
 data the tools request, and records each tool call on your site for audit.
 A House upload sends only the finished House package, its build recipe, and its
 view images, as a private revision of your site. The plugin runs no code on
-your computer: it contains only manifests, skills, and icons.
+your computer: it holds only its manifest, the MCP server entry, an icon,
+skills, this README, and the license.
 
 You can disconnect the assistant at any time in Powerbeat under Account and
 Connected apps. See the [Powerbeat privacy notice](https://powerbeat.ai/en/privacy/).

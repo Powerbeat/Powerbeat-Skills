@@ -26,8 +26,10 @@ does and what data it sends.
   `/plugin install powerbeat@powerbeat` in chat.
 - Muse Code: run
   `muse plugins marketplace add powerbeat Powerbeat/Powerbeat-Skills`, then
-  `muse plugins install powerbeat@powerbeat`. The skills work right away; run
-  `muse plugins approve powerbeat` to turn on the Powerbeat MCP server.
+  `muse plugins install powerbeat@powerbeat` for the skills. Muse Code does not
+  load a plugin's remote MCP server, so add it with
+  `muse mcp add powerbeat --url https://mcp.powerbeat.ai/mcp --user` and sign in
+  with `muse mcp login powerbeat`.
 - Other assistants that read Agent Skills: add the skills with
   `npx skills add Powerbeat/Powerbeat-Skills` and add
   `https://mcp.powerbeat.ai/mcp` as a remote MCP server. The skills need its
@@ -38,9 +40,9 @@ it at any time in Powerbeat under Account and Connected apps.
 
 ## Repository layout
 
-- `plugins/powerbeat/`: the plugin, with its manifests for Claude
-  (`.claude-plugin/`) and for Codex, ChatGPT, GitHub Copilot, and Muse Code
-  (`plugin.json`), its MCP server entries, skills, and icons.
+- `plugins/powerbeat/`: the plugin, with its manifest and icon
+  (`.claude-plugin/`), its MCP server entry (`.mcp.json`), and its skills.
+  Claude, Codex, GitHub Copilot, and Muse Code all read this format.
 - `.claude-plugin/marketplace.json` and `.agents/plugins/marketplace.json`: the
   marketplaces that Claude Code, Codex, GitHub Copilot, and Muse Code read.
 
