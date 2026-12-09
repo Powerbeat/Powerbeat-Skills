@@ -7,14 +7,28 @@ your home with live data and to control your devices when you ask for it.
 
 ## What it does
 
-- Reads live Power flow (kW), Energy totals for today, past days, and months
+The plugin adds two skills, one for questions about your home's Power and
+Energy and one for getting started, and connects your assistant to the
+Powerbeat MCP server. The server's tools can:
+
+- Read live Power flow (kW), Energy totals for today, past days, and months
   (kWh), devices and their status, the solar forecast, rules, manual overrides,
-  and recent device commands.
-- Starts or stops charging, sets the charging current, switches relays, sets the
-  battery reserve, and clears manual overrides. The assistant asks you to
-  confirm each device change, and your role on the site still applies.
-- Helps you get started: it lists the sites your account can see and suggests
-  first questions.
+  recent device commands, your account's name and email address, and the
+  status of a site's 3D House.
+- Send commands to your devices: start or stop charging, set the charging
+  current, switch a relay, and set the battery reserve. These change real
+  equipment. The assistant asks you to confirm each change, and your role on
+  the site still applies.
+- Remove a manual override, so that automation manages the device again.
+- Upload a 3D House and ask to publish it, for site owners and members who
+  build a House with the separate Powerbeat House toolkit: the tools accept the
+  finished House package and its view images as a private revision, check
+  them, and ask for the revision to be published. They cannot publish it
+  themselves: a person opens the review link and clicks Publish in Powerbeat.
+  This plugin does not install or run the toolkit.
+- Grant upload access only for that House upload: a ticket valid for 15
+  minutes. No tool changes who can see or control a site, deletes your data,
+  or makes payments.
 
 ## How to use it
 
@@ -42,8 +56,9 @@ The assistant sends your requests to the Powerbeat MCP server at
 `mcp.powerbeat.ai` together with an OAuth access token for your account.
 Powerbeat returns the Power, Energy, device, forecast, rule, command, and House
 data the tools request, and records each tool call on your site for audit.
-The plugin runs no code on your computer: it contains only manifests, skills,
-and icons.
+A House upload sends only the finished House package, its build recipe, and its
+view images, as a private revision of your site. The plugin runs no code on
+your computer: it contains only manifests, skills, and icons.
 
 You can disconnect the assistant at any time in Powerbeat under Account and
 Connected apps. See the [Powerbeat privacy notice](https://powerbeat.ai/en/privacy/).
