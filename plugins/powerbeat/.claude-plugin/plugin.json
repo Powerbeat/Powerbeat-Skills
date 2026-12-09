@@ -1,0 +1,22 @@
+{
+  "name": "powerbeat",
+  "version": "0.10.0",
+  "displayName": "Powerbeat",
+  "description": "See and control your home energy from Claude: live Power flow, solar, battery, and EV charging through Powerbeat.",
+  "author": {
+    "name": "Powerbeat",
+    "url": "https://powerbeat.ai/en/"
+  },
+  "homepage": "https://powerbeat.ai/en/mcp-server/",
+  "privacyPolicyUrl": "https://powerbeat.ai/en/privacy/",
+  "license": "Apache-2.0",
+  "keywords": [
+    "energy",
+    "solar",
+    "battery",
+    "ev-charging",
+    "home-energy",
+    "smart-home"
+  ],
+  "repository": "https://github.com/Powerbeat/Powerbeat-Skills"
+}

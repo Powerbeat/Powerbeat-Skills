@@ -1,0 +1,30 @@
+{
+  "name": "powerbeat",
+  "description": "See and control your home energy from your AI assistant: live Power flow, solar, battery, EV charging, and your 3D House through Powerbeat.",
+  "owner": {
+    "name": "Powerbeat",
+    "url": "https://powerbeat.ai/en/"
+  },
+  "plugins": [
+    {
+      "name": "powerbeat",
+      "source": "./plugins/powerbeat",
+      "description": "See and control your home energy from your AI assistant: live Power flow, solar, battery, EV charging, and your 3D House through Powerbeat.",
+      "author": {
+        "name": "Powerbeat",
+        "url": "https://powerbeat.ai/en/"
+      },
+      "homepage": "https://powerbeat.ai/en/mcp-server/",
+      "repository": "https://github.com/Powerbeat/Powerbeat-Skills",
+      "license": "Apache-2.0",
+      "keywords": [
+        "energy",
+        "solar",
+        "battery",
+        "ev-charging",
+        "home-energy",
+        "smart-home"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "powerbeat",
+  "version": "0.10.0",
+  "description": "See and control your home energy from your AI assistant: live Power flow, solar, battery, EV charging, and your 3D House through Powerbeat.",
+  "author": {
+    "name": "Powerbeat",
+    "url": "https://powerbeat.ai/en/"
+  },
+  "homepage": "https://powerbeat.ai/en/mcp-server/",
+  "license": "Apache-2.0",
+  "keywords": [
+    "energy",
+    "solar",
+    "battery",
+    "ev-charging",
+    "home-energy",
+    "smart-home"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Powerbeat",
+        "shortDescription": "Your home energy in your AI assistant",
+        "longDescription": "Powerbeat connects your solar system, home battery, EV charger, and grid connection into one home energy view. With the Powerbeat plugin, your AI assistant can answer questions about your home with live data: how much Power the house uses right now, how much solar Energy you generated today or last month, what the battery is doing, and what tomorrow's solar forecast looks like.\n\nWhen you ask for it, the assistant can also act on your devices: start or stop charging, set the charging current, switch a relay, or set the battery reserve. Every device change is confirmed by you first, runs through the same safety checks as the Powerbeat app, and is recorded with your account.\n\nSite owners and members can also build the 3D House of their home with the Powerbeat House toolkit on their computer. A person reviews and publishes each House in Powerbeat.\n\nYou sign in with your Powerbeat account and choose what the assistant may do. Access covers the sites you belong to and respects your role on each site. You can disconnect the assistant at any time in Powerbeat under Account and Connected apps.",
+        "developerName": "Powerbeat",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://powerbeat.ai/en/mcp-server/",
+        "supportURL": "https://powerbeat.ai/en/mcp-server/",
+        "privacyPolicyURL": "https://powerbeat.ai/en/privacy/",
+        "termsOfServiceURL": "https://powerbeat.ai/en/terms/",
+        "defaultPrompt": [
+          "What is my home using right now?",
+          "How much solar Energy did I generate today?",
+          "What does tomorrow's solar forecast look like?"
+        ],
+        "brandColor": "#FF4307",
+        "brandColorDark": "#FF4307",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png",
+        "composerIcon": "./assets/composer-icon.png",
+        "composerIconDark": "./assets/composer-icon-dark.png"
+      },
+      "onboardingSkill": "./skills/powerbeat-onboarding/SKILL.md"
+    }
+  },
+  "repository": "https://github.com/Powerbeat/Powerbeat-Skills"
+}
