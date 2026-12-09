@@ -1,6 +1,6 @@
 {
   "name": "powerbeat",
-  "description": "See and control your home energy from your AI assistant: live Power flow, solar, battery, EV charging, and your 3D House through Powerbeat.",
+  "description": "See and control your home energy from your AI assistant: live Power flow, solar, battery, and EV charging through Powerbeat.",
   "owner": {
     "name": "Powerbeat",
     "url": "https://powerbeat.ai/en/"
@@ -9,7 +9,7 @@
     {
       "name": "powerbeat",
       "source": "./plugins/powerbeat",
-      "description": "See and control your home energy from your AI assistant: live Power flow, solar, battery, EV charging, and your 3D House through Powerbeat.",
+      "description": "See and control your home energy from your AI assistant: live Power flow, solar, battery, and EV charging through Powerbeat.",
       "author": {
         "name": "Powerbeat",
         "url": "https://powerbeat.ai/en/"

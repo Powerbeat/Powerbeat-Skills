@@ -1,9 +1,9 @@
 # Powerbeat AI Plugin
 
 See and control your home energy from your AI assistant: live Power flow, solar,
-battery, EV charging, and your 3D House through
-[Powerbeat](https://powerbeat.ai/en/). The plugin connects your assistant to the
-Powerbeat MCP server and adds skills that teach it to use your live data.
+battery, and EV charging through [Powerbeat](https://powerbeat.ai/en/). The
+plugin connects your assistant to the Powerbeat MCP server and adds skills that
+teach it to use your live data.
 
 The plugin lives in `plugins/powerbeat/`. Its README describes what the plugin
 does and what data it sends.
