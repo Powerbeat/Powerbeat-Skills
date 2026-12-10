@@ -25,48 +25,36 @@ Powerbeat MCP server. The server's tools can:
   finished House package and its view images as a private revision, check
   them, and ask for the revision to be published. They cannot publish it
   themselves: a person opens the review link and clicks Publish in Powerbeat.
-  This plugin does not install or run the toolkit.
+  The toolkit is not part of this plugin.
 - Grant upload access only for that House upload: a ticket valid for 15
   minutes. No tool changes who can see or control a site, deletes your data,
   or makes payments.
 
 ## How to use it
 
-1. Install the plugin:
-   - Claude (chat, Cowork, and Claude Code): install Powerbeat from the Claude
-     directory and enable the Powerbeat connector.
-   - Claude Code from this repository: run
-     `/plugin marketplace add Powerbeat/Powerbeat-Skills`, then
-     `/plugin install powerbeat@powerbeat`.
-   - Codex and the ChatGPT desktop app: run
-     `codex plugin marketplace add Powerbeat/Powerbeat-Skills`, then install
-     Powerbeat from that marketplace in the Plugins Directory.
-   - Other assistants that read Agent Skills: add the skills with
-     `npx skills add Powerbeat/Powerbeat-Skills` and add
-     `https://mcp.powerbeat.ai/mcp` as a remote MCP server. The skills need its
-     tools.
-2. Sign in with your Powerbeat account when the assistant asks, and review the
+1. Sign in with your Powerbeat account when the assistant asks, and review the
    access on the Powerbeat consent screen.
-3. Ask, for example, "What is my home using right now?", "How much solar
+2. Ask, for example, "What is my home using right now?", "How much solar
    Energy did I generate today?", or "Set the charger to 10 A".
+3. Confirm each device change when the assistant asks you to.
 
 ## What data it sends
 
-The assistant sends your requests to the Powerbeat MCP server at
-`mcp.powerbeat.ai` together with an OAuth access token for your account.
-Powerbeat returns the Power, Energy, device, forecast, rule, command, and House
-data the tools request, and records each tool call on your site for audit.
-A House upload sends only the finished House package, its build recipe, and its
-view images, as a private revision of your site. The plugin runs no code on
-your computer: it holds only its manifest, the MCP server entry, an icon,
-skills, this README, and the license.
+The assistant sends your requests to the Powerbeat MCP server together with an
+OAuth access token for your account. Powerbeat returns the Power, Energy,
+device, forecast, rule, command, and House data the tools request, and records
+each tool call on your site for audit. A House upload sends only the finished
+House package, its build recipe, and its view images, as a private revision of
+your site. The plugin runs no code on your computer: it holds only its
+manifest, the MCP server entry, an icon, skills, this README, and the license.
 
 You can disconnect the assistant at any time in Powerbeat under Account and
-Connected apps. See the [Powerbeat privacy notice](https://powerbeat.ai/en/privacy/).
+Connected apps. The Powerbeat privacy notice, linked from this plugin's
+listing, explains how Powerbeat handles your data.
 
 ## License
 
 The plugin manifests and skills are licensed under the Apache License 2.0 (see
-`LICENSE`). The Powerbeat service, API, and apps are not covered by this license.
-Powerbeat and the Powerbeat logo are trademarks and are not licensed for other
-use.
+the LICENSE file). The Powerbeat service, API, and apps are not covered by this
+license. Powerbeat and the Powerbeat logo are trademarks and are not licensed
+for other use.

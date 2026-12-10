@@ -1,6 +1,6 @@
 ---
 name: powerbeat-onboarding
-description: Help a new user connect Powerbeat and try the first questions. Use right after the Powerbeat plugin is installed or when the user asks how to get started with Powerbeat.
+description: Help a new user connect Powerbeat and try the first questions. Use when the user first connects Powerbeat or asks how to get started with Powerbeat.
 ---
 
 # Getting started with Powerbeat
